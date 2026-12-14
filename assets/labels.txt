@@ -1,0 +1,6 @@
+jitomate_danado
+jitomate_fresco
+naranja_danado
+naranja_fresco
+platano_danado
+platano_fresco

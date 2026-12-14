@@ -1,0 +1,27 @@
+name: frutacheck
+description: "FrutaCheck: prototipo MVP que clasifica la calidad de plátano, naranja y jitomate con una CNN (MobileNetV2) en TensorFlow Lite, sin internet."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.4
+  # Copia local parcheada de tflite_v2 (la misma que ya compila en senales_transito)
+  tflite_v2:
+    path: packages/tflite_v2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model.tflite
+    - assets/labels.txt
